@@ -1,0 +1,6 @@
+{
+  "name": "腾讯文档AI协同引擎",
+  "description": "基于AI深度协同的下一代文档协作平台，支持AI自动续写、语义化排版、协作看板及冲突检测。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI协作", "文档编辑", "项目管理"]
+}
